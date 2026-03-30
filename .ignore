@@ -1,0 +1,11 @@
+echo "
+__pycache__/
+*.pyc
+.env
+.venv
+venv/
+pharma_rag.db
+*.db
+faiss_index/
+.DS_Store
+"
