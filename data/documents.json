@@ -1,0 +1,189 @@
+[
+  {
+    "doc_id": "DOC-MBR-001",
+    "title": "Paracetamol MBR",
+    "module": "Production",
+    "submodule": "MBR",
+    "version": "v1",
+    "status": "Draft",
+    "effective_date": "2023-01-01",
+    "content": "MBR defines manufacturing steps, IPC checks, and equipment setup."
+  },
+  {
+    "doc_id": "DOC-MBR-002",
+    "title": "Paracetamol MBR",
+    "module": "Production",
+    "submodule": "MBR",
+    "version": "v2",
+    "status": "Approved",
+    "effective_date": "2024-01-01",
+    "content": "MBR includes batch overview, IPC checks, equipment verification and only approved SOP references."
+  },
+  {
+    "doc_id": "DOC-BMR-001",
+    "title": "Batch Record Execution",
+    "module": "Production",
+    "submodule": "BMR",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2024-01-05",
+    "content": "BMR records actual manufacturing steps, deviations, IPC results and QA disposition."
+  },
+  {
+    "doc_id": "DOC-SOP-001",
+    "title": "Compression SOP",
+    "module": "Production",
+    "submodule": "SOP",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2023-06-01",
+    "content": "Compression SOP defines machine setup, compression force and tablet weight checks."
+  },
+  {
+    "doc_id": "DOC-SOP-002",
+    "title": "Granulation SOP",
+    "module": "Production",
+    "submodule": "SOP",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2023-07-01",
+    "content": "Granulation SOP defines binder addition, mixing time and moisture limits."
+  },
+
+  {
+    "doc_id": "DOC-DEV-001",
+    "title": "Deviation Report 1",
+    "module": "Quality",
+    "submodule": "Deviation",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2024-02-01",
+    "content": "Deviation includes description, root cause, impact assessment and QA disposition."
+  },
+  {
+    "doc_id": "DOC-DEV-002",
+    "title": "Deviation Report 2",
+    "module": "Quality",
+    "submodule": "Deviation",
+    "version": "v1",
+    "status": "Draft",
+    "effective_date": "2024-02-10",
+    "content": "Deviation report draft includes initial findings and containment actions."
+  },
+  {
+    "doc_id": "DOC-CAPA-001",
+    "title": "CAPA Process",
+    "module": "Quality",
+    "submodule": "CAPA",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2023-12-01",
+    "content": "CAPA includes corrective action, preventive action, root cause and effectiveness checks."
+  },
+  {
+    "doc_id": "DOC-CAPA-002",
+    "title": "CAPA Process",
+    "module": "Quality",
+    "submodule": "CAPA",
+    "version": "v2",
+    "status": "Approved",
+    "effective_date": "2024-02-01",
+    "content": "CAPA includes root cause analysis, corrective action, preventive action and effectiveness verification."
+  },
+
+  {
+    "doc_id": "DOC-GRN-001",
+    "title": "GRN Process",
+    "module": "Inventory",
+    "submodule": "GRN",
+    "version": "v1",
+    "status": "Draft",
+    "effective_date": "2023-11-01",
+    "content": "GRN records incoming materials, COA and QC inspection status."
+  },
+  {
+    "doc_id": "DOC-GRN-002",
+    "title": "GRN Process",
+    "module": "Inventory",
+    "submodule": "GRN",
+    "version": "v2",
+    "status": "Approved",
+    "effective_date": "2024-01-15",
+    "content": "GRN includes incoming materials, COA verification, QC status and vendor details."
+  },
+  {
+    "doc_id": "DOC-STK-001",
+    "title": "Stock Movement",
+    "module": "Inventory",
+    "submodule": "Stock",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2024-01-20",
+    "content": "Stock movement includes transfer, issue, dispatch and return operations."
+  },
+
+  {
+    "doc_id": "DOC-SOP-003",
+    "title": "Coating SOP",
+    "module": "Production",
+    "submodule": "SOP",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2023-08-01",
+    "content": "Coating SOP defines spray rate, pan speed and drying conditions."
+  },
+  {
+    "doc_id": "DOC-SOP-004",
+    "title": "Packaging SOP",
+    "module": "Production",
+    "submodule": "SOP",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2023-09-01",
+    "content": "Packaging SOP defines labeling, reconciliation and packaging checks."
+  },
+
+  {
+    "doc_id": "DOC-DEV-003",
+    "title": "Deviation Report 3",
+    "module": "Quality",
+    "submodule": "Deviation",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2024-03-01",
+    "content": "Deviation includes investigation, root cause and corrective actions."
+  },
+
+  {
+    "doc_id": "DOC-CAPA-003",
+    "title": "CAPA Record 3",
+    "module": "Quality",
+    "submodule": "CAPA",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2024-03-10",
+    "content": "CAPA ensures elimination of root cause and includes effectiveness verification."
+  },
+
+  {
+    "doc_id": "DOC-GRN-003",
+    "title": "GRN Incoming",
+    "module": "Inventory",
+    "submodule": "GRN",
+    "version": "v1",
+    "status": "Approved",
+    "effective_date": "2024-02-20",
+    "content": "GRN captures material receipt, QC status and storage location."
+  },
+
+  {
+    "doc_id": "DOC-STK-002",
+    "title": "Stock Movement 2",
+    "module": "Inventory",
+    "submodule": "Stock",
+    "version": "v2",
+    "status": "Approved",
+    "effective_date": "2024-02-25",
+    "content": "Stock movement tracks issue, transfer and dispatch with documentation."
+  }
+]

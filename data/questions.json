@@ -1,0 +1,31 @@
+[
+  {"question": "What does MBR define?", "answer": "manufacturing steps", "doc_id": "DOC-MBR-002"},
+  {"question": "What does BMR record?", "answer": "deviations", "doc_id": "DOC-BMR-001"},
+  {"question": "What is included in CAPA?", "answer": "corrective action", "doc_id": "DOC-CAPA-002"},
+  {"question": "What does GRN include?", "answer": "incoming materials", "doc_id": "DOC-GRN-002"},
+  {"question": "What does stock movement track?", "answer": "transfer", "doc_id": "DOC-STK-002"},
+
+  {"question": "Which version of MBR is used?", "answer": "v2", "doc_id": "DOC-MBR-002"},
+  {"question": "Is draft GRN used?", "answer": "insufficient", "doc_id": ""},
+  {"question": "What does deviation include?", "answer": "root cause", "doc_id": "DOC-DEV-001"},
+  {"question": "What does SOP define?", "answer": "setup", "doc_id": "DOC-SOP-001"},
+  {"question": "What is CAPA effectiveness?", "answer": "verification", "doc_id": "DOC-CAPA-002"},
+
+  {"question": "Explain IPC checks?", "answer": "ipc", "doc_id": "DOC-MBR-002"},
+  {"question": "What is QA disposition?", "answer": "qa", "doc_id": "DOC-BMR-001"},
+  {"question": "What does coating SOP define?", "answer": "spray", "doc_id": "DOC-SOP-003"},
+  {"question": "What does packaging SOP define?", "answer": "labeling", "doc_id": "DOC-SOP-004"},
+  {"question": "What is deviation investigation?", "answer": "investigation", "doc_id": "DOC-DEV-003"},
+
+  {"question": "Unknown pharma rule?", "answer": "insufficient", "doc_id": ""},
+  {"question": "Temperature limit?", "answer": "insufficient", "doc_id": ""},
+  {"question": "Shelf life?", "answer": "insufficient", "doc_id": ""},
+  {"question": "Humidity level?", "answer": "insufficient", "doc_id": ""},
+  {"question": "Unknown SOP?", "answer": "insufficient", "doc_id": ""},
+
+  {"question": "GRN QC status?", "answer": "qc", "doc_id": "DOC-GRN-002"},
+  {"question": "Stock dispatch?", "answer": "dispatch", "doc_id": "DOC-STK-001"},
+  {"question": "CAPA root cause?", "answer": "root cause", "doc_id": "DOC-CAPA-002"},
+  {"question": "Deviation impact?", "answer": "impact", "doc_id": "DOC-DEV-001"},
+  {"question": "MBR SOP reference?", "answer": "approved sop", "doc_id": "DOC-MBR-002"}
+]
